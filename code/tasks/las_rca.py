@@ -10,6 +10,8 @@ from tasks.util import *
 from torch.utils.data import DataLoader
 from llm.util import *
 from pprint import pprint
+from llm.common import DOUBAO_MODEL   # 从 common.py 导入统一的模型名
+model_name = DOUBAO_MODEL
 
 
 class LasRCA(BaseClass):
@@ -216,7 +218,7 @@ if __name__ == '__main__':
 
     parser.add_argument('--seed', type=int, default=409, help='Random seed for deterministic')
     parser.add_argument('--k', type=int, default=1, help='The k-th retraining.')
-    parser.add_argument('--labeling_strategy', type=str, default='GPT4', help='random_labeling_24')
+    parser.add_argument('--labeling_strategy', type=str, default='DOUBAO_MODEL', help='random_labeling_24')
     parser.add_argument('--gpu', type=int, default=0, help='The gpu no. used for training and inference (defaults to 0)')
     parser.add_argument('--max_threads', type=int, default=None, help='The maximum allowed number of threads used by this process')
     parser.add_argument('--batch_size', type=int, default=32, help='The batch size (defaults to 8)')
