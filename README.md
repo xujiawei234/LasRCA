@@ -1,6 +1,4 @@
-好的，以下是根据你们实验报告（基于 Online Boutique 和豆包 API）调整后的完整 `README.md` 文档。你可以直接替换原仓库中的 README 文件。
 
----
 
 # LasRCA – 适配 Online Boutique 的 One-Shot 故障根因分析框架
 
